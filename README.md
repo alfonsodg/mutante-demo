@@ -14,6 +14,12 @@ Run the tests with:
 python3 -m pytest -q
 ```
 
-Try it in Mutante by pasting this URL:
+Try it in Mutante by pasting this URL into the live app:
 
-<https://github.com/alfonsodg/mutante-demo>
+- Live app: <https://mutante.apulab.info>
+- Repository URL: <https://github.com/alfonsodg/mutante-demo>
+
+Mutante runs the baseline suite, injects bugs with AST and LLM mutation
+operators, reports surviving mutants with diffs and explanations, and proves
+killing tests. This repository intentionally keeps only happy-path tests so
+the run always shows actionable gaps.
